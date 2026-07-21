@@ -1,0 +1,12 @@
+<a href="/blog/{{ article.slug }}" class="card">
+  <div class="card-content">
+    <h2 class="card-title">{{ article.title }}</h2>
+    <p class="card-subtitle">{{ article.subtitle }}</p>
+    <div class="card-footer">
+      <span class="card-date">{{ article.date_published }}</span>
+      {% with tags=article.tags %}
+        {% include "components/tags.html" %}
+      {% endwith %}
+    </div>
+  </div>
+</a>

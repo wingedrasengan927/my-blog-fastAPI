@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{{ article.title }}</title>
+
+    <link rel="stylesheet" href="/static/article.css" />
+    <link rel="stylesheet" href="/static/editor_style.css" />
+
+    <!-- MathJax Configuration -->
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [
+            ["$", "$"],
+            ["\\(", "\\)"],
+          ],
+          displayMath: [
+            ["$$", "$$"],
+            ["\\[", "\\]"],
+          ],
+        },
+        output: {
+          displayOverflow: "linebreak",
+          linebreaks: {
+            inline: true,
+            width: "100%",
+            lineleading: 0.6,
+          },
+        },
+        startup: {
+          typeset: true,
+        },
+      };
+    </script>
+    <script
+      type="text/javascript"
+      id="MathJax-script"
+      async
+      src="https://cdn.jsdelivr.net/npm/mathjax@4.1.2/tex-mml-chtml.js"
+    ></script>
+
+    <!-- MathJax Resize Handler (Debounced) -->
+    <script>
+      let resizeTimeout;
+      window.addEventListener("resize", () => {
+        clearTimeout(resizeTimeout);
+        resizeTimeout = setTimeout(() => {
+          if (window.MathJax && MathJax.startup && MathJax.startup.document) {
+            MathJax.startup.document.state(100);
+            MathJax.startup.document.render();
+          }
+        }, 200);
+      });
+    </script>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <a href="/" class="back-link">
+		<!-- "<-" icon -->
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="19" y1="12" x2="5" y2="12"></line>
+          <polyline points="12 19 5 12 12 5"></polyline>
+        </svg>
+        <span>All Articles</span>
+      </a>
+    </nav>
+
+    <!-- Article Content -->
+    <div class="editor-wrapper">
+      <div id="lexical-editor" class="medium-editor-root">
+        {{ content_html | safe }}
+      </div>
+    </div>
+  </body>
+</html>

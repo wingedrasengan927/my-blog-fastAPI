@@ -1,0 +1,43 @@
+articles:
+  - title: Why (and when) is multi-collinearity a problem for your model
+    subtitle: Understanding the impact of multi-collinearity on your regression models.
+    tags: machine learning, linear algebra
+    date_published: October 25, 2025
+    slug: multi-collinearity-problem
+    reference: articles/the_problem_with_multi-collinearity.html
+  - title: An In-Depth Guide to PCA
+    subtitle: The Linear Algebra of Dimensionality Reduction
+    tags: machine learning, linear algebra
+    date_published: June 12, 2025
+    slug: pca-guide
+    reference: articles/PCA.html
+  - title: A Gentle Introduction to Bayesian Personalized Ranking from Implicit Feedback
+    subtitle: The Mathematical Mechanics of Pairwise Learning-to-Rank
+    tags: machine learning, recommender systems
+    date_published: January 11, 2026
+    slug: bpr-intro
+    reference: articles/BPR.html
+  - title: Introduction to Newton's Method
+    subtitle: "Beyond Gradient Descent: The Power of Second-Order Optimization"
+    tags: machine learning, optimization
+    date_published: June 4, 2025
+    slug: newtons-method
+    reference: articles/newtons_method.html
+  - title: A Gentle Introduction to Model-Based Collaborative Filtering and Funk SVD
+    subtitle: Factorizing the User-Item Matrix for Recommendations
+    tags: linear algebra, recommender systems
+    date_published: February 23, 2026
+    slug: funk-svd
+    reference: articles/funk_svd.html
+  - title: "A Gentle Introduction to EASE: Embarrassingly Shallow Autoencoders for Sparse Data"
+    subtitle: A simple method to obtain item-item similarity using constrained least squares
+    tags: linear algebra, recommender systems
+    date_published: February 10, 2026
+    slug: ease-intro
+    reference: articles/EASE.html
+  - title: "Introduction to ControlBurn: How to Train Gradient Boosted Trees for Better Interpretability"
+    subtitle: Eliminating feature redundancy for sharper feature importance
+    tags: machine learning
+    date_published: April 20, 2026
+    slug: controlburn
+    reference: articles/control_burn.html
